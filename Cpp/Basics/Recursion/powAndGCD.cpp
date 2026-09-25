@@ -24,5 +24,5 @@ int gcd(int a, int b){
 
 int main(){
     cout<<apown(2,3)<<endl;
-    cout<<gcd(12, 144);
+    cout<<gcd(74, 156);
 }
