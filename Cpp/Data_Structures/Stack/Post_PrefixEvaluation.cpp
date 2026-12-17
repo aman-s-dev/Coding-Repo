@@ -69,6 +69,7 @@ int evaluatePostfix(vector<string>& arr) {
     }
     return st.top();
 }
+
 // =============================================================
 int main() {
     vector<string> pre = {"2", "3", "1", "*", "+", "9", "-"};

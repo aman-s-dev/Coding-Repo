@@ -119,7 +119,7 @@ string infixToPrefix(string s) {                        // to PREFIX
 
 // ===========================================================
 int main() {
-    string exp = "a*(b+c)/d";
+    string exp = "a+b*c/d^e^f*g";
     cout << infixToPostfix(exp) << endl;
     cout << infixToPrefix(exp);
     return 0;
